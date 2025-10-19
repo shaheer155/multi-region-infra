@@ -1,0 +1,16 @@
+# Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Lock files
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+
+# Other generated files
+*.tfplan
+*.zip
